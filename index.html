@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="三角洲行動新手攻略、模式介紹、撤離思路與小隊合作指南。">
+  <title>三角洲行動｜戰術攻略站</title>
+  <style>
+    :root { --bg:#101820; --panel:#182630; --panel2:#20333f; --text:#edf3f5; --muted:#a9bac2; --accent:#b6e35a; --line:#314752; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    header { padding:56px 20px 44px; background:linear-gradient(135deg,#152631,#293e35); border-bottom:1px solid var(--line); }
+    .wrap { width:min(1080px,92%); margin:auto; }
+    .tag { color:var(--accent); letter-spacing:.12em; font-weight:700; font-size:.82rem; }
+    h1 { font-size:clamp(2rem,5vw,3.6rem); line-height:1.15; margin:.35em 0; }
+    header p { color:#d2dfe3; max-width:700px; }
+    nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    nav a { color:var(--text); text-decoration:none; border:1px solid #58706d; border-radius:999px; padding:7px 14px; }
+    nav a:hover { background:var(--accent); color:#142018; }
+    main { padding:34px 0 60px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+    section { margin:28px 0; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:20px; }
+    h2 { font-size:1.55rem; margin:0 0 14px; }
+    h3 { margin:.2em 0 .5em; color:var(--accent); }
+    p, li { color:#d3dfe3; }
+    .callout { border-left:4px solid var(--accent); background:var(--panel2); padding:14px 18px; border-radius:8px; }
+    .pill { display:inline-block; color:var(--accent); border:1px solid #637b46; border-radius:999px; padding:2px 9px; font-size:.78rem; margin-bottom:8px; }
+    footer { border-top:1px solid var(--line); padding:24px 0; color:var(--muted); font-size:.9rem; }
+    a { color:var(--accent); }
+    @media (max-width:600px) { header { padding-top:38px; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="tag">DELTA FORCE · PLAYER FIELD GUIDE</div>
+    <h1>三角洲行動<br>戰術攻略站</h1>
+    <p>從新手入門到小隊協作：整理模式觀念、戰前準備、戰場決策與撤離檢查，讓每一場對局都更有計畫。</p>
+    <nav aria-label="主要導覽">
+      <a href="#start">新手入門</a><a href="#modes">模式指南</a><a href="#team">小隊合作</a><a href="#checklist">出戰清單</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section id="start">
+    <h2>新手入門：先建立穩定流程</h2>
+    <div class="grid">
+      <article class="card"><span class="pill">01 · 開局</span><h3>先確認任務</h3><p>進場前閱讀任務目標、地圖提示與裝備限制。先決定本局要完成的事，不要一開始就被交戰牽著走。</p></article>
+      <article class="card"><span class="pill">02 · 過程</span><h3>管理資源</h3><p>留意背包空間、補給狀態與任務物品。高價值物品到手後，重新評估繼續探索或準備撤離。</p></article>
+      <article class="card"><span class="pill">03 · 結束</span><h3>復盤一件事</h3><p>每場結束後只挑一個可改善項目，例如路線選擇、溝通時機或資源管理，逐場累積穩定度。</p></article>
+    </div>
+  </section>
+
+  <section id="modes">
+    <h2>模式指南</h2>
+    <div class="grid">
+      <article class="card"><h3>烽火地帶</h3><p>以搜集、任務與成功撤離為核心。規劃進出路線、注意局勢變化，並在收益與風險之間做選擇。</p><ul><li>出發前設定本局目標。</li><li>物資取得後定期整理背包。</li><li>預留足夠時間前往撤離點。</li></ul></article>
+      <article class="card"><h3>全面戰場</h3><p>以團隊目標與區域控制為主。優先配合隊伍推進、支援與防守，不要只看個人數據。</p><ul><li>留意目前目標區域。</li><li>依隊伍需求選擇職責。</li><li>重生後快速回到團隊節奏。</li></ul></article>
+    </div>
+    <p class="callout">提醒：地圖、任務、數值與平衡會隨版本調整；出發前請以遊戲內最新資訊為準。</p>
+  </section>
+
+  <section id="team">
+    <h2>小隊合作：把資訊說清楚</h2>
+    <div class="grid">
+      <article class="card"><h3>報點四要素</h3><p>使用「位置、方向、觀察到的狀況、需要的支援」組織語句。簡短而明確，比連續聊天更有效。</p></article>
+      <article class="card"><h3>分工與集合</h3><p>開局先約定誰負責觀察、誰處理任務、誰留意隊伍狀態；行動前確認集合點與撤離共識。</p></article>
+      <article class="card"><h3>尊重隊友資訊</h3><p>避免重複報點或互相覆蓋語音。若資訊不確定，明確說「疑似」或「最後看到的位置」。</p></article>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <h2>出戰前 30 秒檢查</h2>
+    <div class="card">
+      <ul>
+        <li>已確認本局模式與任務目標。</li>
+        <li>裝備、補給與背包空間符合本局計畫。</li>
+        <li>已與隊友確認分工、集合方式與撤離共識。</li>
+        <li>知道如何查看地圖、任務提示與剩餘時間。</li>
+        <li>設定一個本局想練習的重點。</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <h2>網站內容說明</h2>
+    <p>本網站為玩家自製攻略整理範本，並非官方網站。遊戲名稱及相關商標屬其權利人所有；內容請依實際版本持續更新。</p>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 三角洲行動戰術攻略站 · 玩家自製資訊整理</div></footer>
+</body>
+</html>
